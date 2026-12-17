@@ -87,12 +87,14 @@ A circuit that amplifies that amplifies the difference between two input signals
 
 ### PRACTICAL GRAPH
 
-<img width="1142" height="1490" alt="image" src="https://github.com/user-attachments/assets/8da3e221-efab-4298-a37d-5d8d2314d229" />
+<img width="1166" height="1600" alt="WhatsApp Image 2026-12-17 at 10 10 23 PM" src="https://github.com/user-attachments/assets/a07a28ba-9396-425c-8ba6-f513324640f5" />
+
 
 
 ### CIRCUIT DIAGRAM
 
-<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/40909027-5a1e-4762-8f14-d1e76dda0040" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-17 at 10 10 24 PM" src="https://github.com/user-attachments/assets/ccf03177-14db-463f-9f22-b25c0d446b31" />
+
 
 
 ### DIFFERENTIAL  AMPLIFIER
@@ -106,7 +108,7 @@ A circuit that amplifies that amplifies the difference between two input signals
 | 1    |    3.8      |    6.6    |        2.8            |      2.52           |
 | 2    |    4.5      |    8.2    |        3.7            |      3.71           |
 
-<img width="1508" height="1512" alt="image" src="https://github.com/user-attachments/assets/410ce115-8d7c-49fb-950b-5b7905f9a659" />
+
 
 
 
