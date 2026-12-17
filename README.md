@@ -55,7 +55,6 @@ A circuit that amplifies that amplifies the difference between two input signals
 | 1    |    540mv    |  0.30ms   |             5.4v      |          4.1v       |
 | 2    |    940mv    |  0.30ms   |              9.4v     |          9.0v       |
 
-<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/29786042-682a-4185-9e7e-b74eb772244b" />
 
 
 # MODEL GRAPH
@@ -63,11 +62,13 @@ A circuit that amplifies that amplifies the difference between two input signals
 
 ### PRACTICAL GRAPH
 
-<img width="1600" height="904" alt="image" src="https://github.com/user-attachments/assets/7dedc856-c46a-4771-9ee0-47cf020e51ee" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-17 at 10 08 51 PM" src="https://github.com/user-attachments/assets/7c17c59c-dd34-47bb-a4ea-be5e8ed58e5d" />
+
 
 ### CIRCUIT DIAGRAM
 
-<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/50d18c83-2bc4-4b4b-9b4f-f7696c670fa3" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-17 at 10 09 09 PM" src="https://github.com/user-attachments/assets/bd00b9e1-ce69-4da8-a1a5-3ef160e7af8c" />
+
 
 ### NON-INVERING AMPLIFIER
 
@@ -79,7 +80,6 @@ A circuit that amplifies that amplifies the difference between two input signals
 | 1    |     960mV   |  0.303ms  |      10.56mV          |       12.96V        |
 
 
-<img width="1600" height="1180" alt="image" src="https://github.com/user-attachments/assets/ef5f7b02-041f-4fff-9857-0d4562275cda" />
 
 
 # MODEL GRAPH
