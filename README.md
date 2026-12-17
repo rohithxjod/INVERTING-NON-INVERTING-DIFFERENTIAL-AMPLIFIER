@@ -35,7 +35,13 @@ A circuit that amplifies that amplifies the difference between two input signals
 
 ### PRACTICAL GRAPH
 
+<img width="1600" height="1240" alt="image" src="https://github.com/user-attachments/assets/f5babfb1-7c75-4c48-a1dd-350780cca545" />
+
+
 ### CIRCUIT DIAGRAM
+
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/950b1a9b-58a5-4e96-9306-ec687a2e145d" />
+
 
 ### INVERING AMPLIFIER
 
@@ -45,9 +51,10 @@ A circuit that amplifies that amplifies the difference between two input signals
 ### TABULATION
 | S.No | Vin (volts) | Time (ms) | Vo (Theoretical) [V] | Vo (Practical) [V] |
 |------|-------------|-----------|-----------------------|---------------------|
-| 1    |             |           |                       |                     |
-| 2    |             |           |                       |                     |
-| 3    |             |           |                       |                     |
+| 1    |    540mv    |  0.30ms   |             5.4v      |          4.1v       |
+| 2    |    940mv    |  0.30ms   |              9.4v     |          9.0v       |
+
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/29786042-682a-4185-9e7e-b74eb772244b" />
 
 
 # MODEL GRAPH
@@ -55,7 +62,11 @@ A circuit that amplifies that amplifies the difference between two input signals
 
 ### PRACTICAL GRAPH
 
+<img width="1600" height="904" alt="image" src="https://github.com/user-attachments/assets/7dedc856-c46a-4771-9ee0-47cf020e51ee" />
+
 ### CIRCUIT DIAGRAM
+
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/50d18c83-2bc4-4b4b-9b4f-f7696c670fa3" />
 
 ### NON-INVERING AMPLIFIER
 
@@ -64,27 +75,38 @@ A circuit that amplifies that amplifies the difference between two input signals
 ### TABULATION
 | S.No | Vin (volts) | Time (ms) | Vo (Theoretical) [V] | Vo (Practical) [V] |
 |------|-------------|-----------|-----------------------|---------------------|
-| 1    |             |           |                       |                     |
-| 2    |             |           |                       |                     |
-| 3    |             |           |                       |                     |
+| 1    |     960mV   |  0.303ms  |      10.56mV          |       12.96V        |
+
+
+<img width="1600" height="1180" alt="image" src="https://github.com/user-attachments/assets/ef5f7b02-041f-4fff-9857-0d4562275cda" />
+
 
 # MODEL GRAPH
 <img width="940" height="401" alt="image" src="https://github.com/user-attachments/assets/9a1a005e-447f-498f-b473-ebf591512669" />
 
 ### PRACTICAL GRAPH
 
+<img width="1142" height="1490" alt="image" src="https://github.com/user-attachments/assets/8da3e221-efab-4298-a37d-5d8d2314d229" />
+
+
 ### CIRCUIT DIAGRAM
+
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/40909027-5a1e-4762-8f14-d1e76dda0040" />
+
 
 ### DIFFERENTIAL  AMPLIFIER
 
 <img width="940" height="614" alt="image" src="https://github.com/user-attachments/assets/b7b51220-5031-44de-be37-2d8e2962fa49" />
 
 ### TABULATION
+### TABULATION
 | S.No | V1 (volts) | V2 (volts) | Vo (Theoretical) [V] | Vo (Practical) [V] |
 |------|-------------|-----------|-----------------------|---------------------|
-| 1    |             |           |                       |                     |
-| 2    |             |           |                       |                     |
-| 3    |             |           |                       |                     |
+| 1    |    3.8      |    6.6    |        2.8            |      2.52           |
+| 2    |    4.5      |    8.2    |        3.7            |      3.71           |
+
+<img width="1508" height="1512" alt="image" src="https://github.com/user-attachments/assets/410ce115-8d7c-49fb-950b-5b7905f9a659" />
+
 
 
 ### PROCEDURE:
